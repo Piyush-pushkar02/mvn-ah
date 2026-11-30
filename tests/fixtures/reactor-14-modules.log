@@ -1,0 +1,596 @@
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] Acme Parent                                                            [pom]
+[INFO] Acme Common Model                                                      [jar]
+[INFO] Acme Auth, Audit and secure communication                      [jar]
+[INFO] Acme Natural Language Decoder Module                               [jar]
+[INFO] Acme Storage                                                           [jar]
+[INFO] Acme Events                                                            [jar]
+[INFO] Acme Workflow Engine                                                   [jar]
+[INFO] Acme MCP Core                                                          [jar]
+[INFO] Acme Memory Client                                                     [jar]
+[INFO] Acme Tools                                                             [jar]
+[INFO] Acme Agent Runtime                                                     [jar]
+[INFO] Acme Core Engine                                                     [jar]
+[INFO] Acme Web                                                               [jar]
+[INFO] Acme Distribution                                                      [jar]
+[INFO] 
+[INFO] ---------------------< com.acme:acme-parent >---------------------
+[INFO] Building Acme Parent 2.0.0   [1/14]
+[INFO]   from acme-parent/pom.xml
+[INFO] -------------------------------[ pom ]--------------------------------
+[INFO] 
+[INFO] --- clean:3.1.0:clean (default-clean) @ acme-parent ---
+[INFO] --- install:3.1.0:install (default-install) @ acme-parent ---
+@@advance 0.1
+[INFO] ---------------------< com.acme:acme-common >---------------------
+[INFO] Building Acme Common Model 2.0.0   [2/14]
+[INFO]   from acme-common/pom.xml
+[INFO] -------------------------------[ jar ]--------------------------------
+[INFO] 
+[INFO] --- clean:3.1.0:clean (default-clean) @ acme-common ---
+[INFO] --- resources:3.1.0:resources (default-resources) @ acme-common ---
+[INFO] Copying 3 resources from src/main/resources to target/classes
+@@advance 0.1
+[INFO] --- compiler:3.1.0:compile (default-compile) @ acme-common ---
+[INFO] Compiling 412 source files with javac [debug release 21] to target/classes
+@@advance 3.6
+[INFO] --- resources:3.1.0:testResources (default-testResources) @ acme-common ---
+[INFO] --- compiler:3.1.0:testCompile (default-testCompile) @ acme-common ---
+@@advance 0.7
+[INFO] --- surefire:3.1.0:test (default-test) @ acme-common ---
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.acme.acmecommon.Part0Test
+some noise from tests
+[WARNING] Tests run: 100, Failures: 0, Errors: 0, Skipped: 6, Time elapsed: 4.950 s -- in com.acme.acmecommon.Part0Test
+[INFO] Running com.acme.acmecommon.Part1Test
+some noise from tests
+[INFO] Tests run: 100, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.950 s -- in com.acme.acmecommon.Part1Test
+[INFO] Running com.acme.acmecommon.Part2Test
+some noise from tests
+[INFO] Tests run: 100, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.950 s -- in com.acme.acmecommon.Part2Test
+[INFO] Running com.acme.acmecommon.Part3Test
+some noise from tests
+[INFO] Tests run: 103, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.950 s -- in com.acme.acmecommon.Part3Test
+[INFO] 
+[INFO] Results:
+[INFO] 
+[WARNING] Tests run: 403, Failures: 0, Errors: 0, Skipped: 6
+[INFO] 
+@@advance 19.8
+[INFO] --- jar:3.1.0:jar (default-jar) @ acme-common ---
+@@advance 0.3
+[INFO] --- jar:3.1.0:jar (default-jar) @ acme-common ---
+@@advance 0.3
+[INFO] --- install:3.1.0:install (default-install) @ acme-common ---
+@@advance 0.1
+[INFO] --------------------< com.acme:acme-security >--------------------
+[INFO] Building Acme Auth, Audit and secure communication 2.0.0   [3/14]
+[INFO]   from acme-security/pom.xml
+[INFO] -------------------------------[ jar ]--------------------------------
+[INFO] 
+[INFO] --- clean:3.1.0:clean (default-clean) @ acme-security ---
+[INFO] --- resources:3.1.0:resources (default-resources) @ acme-security ---
+[INFO] Copying 3 resources from src/main/resources to target/classes
+@@advance 0.1
+[INFO] --- compiler:3.1.0:compile (default-compile) @ acme-security ---
+[INFO] Compiling 190 source files with javac [debug release 21] to target/classes
+[WARNING] /src/main/java/com/acme/Sec.java:[44,12] [deprecation] foo() in Bar has been deprecated
+@@advance 2.1
+[INFO] --- resources:3.1.0:testResources (default-testResources) @ acme-security ---
+[INFO] --- compiler:3.1.0:testCompile (default-testCompile) @ acme-security ---
+@@advance 0.7
+[INFO] --- surefire:3.1.0:test (default-test) @ acme-security ---
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.acme.acmesecurity.Part0Test
+some noise from tests
+[INFO] Tests run: 29, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.100 s -- in com.acme.acmesecurity.Part0Test
+[INFO] Running com.acme.acmesecurity.Part1Test
+some noise from tests
+[INFO] Tests run: 29, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.100 s -- in com.acme.acmesecurity.Part1Test
+[INFO] Running com.acme.acmesecurity.Part2Test
+some noise from tests
+[INFO] Tests run: 29, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.100 s -- in com.acme.acmesecurity.Part2Test
+[INFO] Running com.acme.acmesecurity.Part3Test
+some noise from tests
+[INFO] Tests run: 31, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.100 s -- in com.acme.acmesecurity.Part3Test
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 118, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+@@advance 8.4
+[INFO] --- jar:3.1.0:jar (default-jar) @ acme-security ---
+@@advance 0.3
+[INFO] --- install:3.1.0:install (default-install) @ acme-security ---
+@@advance 0.1
+[INFO] -------------------< com.acme:acme-nl-decoder >-------------------
+[INFO] Building Acme Natural Language Decoder Module 2.0.0   [4/14]
+[INFO]   from acme-nl-decoder/pom.xml
+[INFO] -------------------------------[ jar ]--------------------------------
+[INFO] 
+[INFO] --- clean:3.1.0:clean (default-clean) @ acme-nl-decoder ---
+[INFO] --- resources:3.1.0:resources (default-resources) @ acme-nl-decoder ---
+[INFO] Copying 3 resources from src/main/resources to target/classes
+@@advance 0.1
+[INFO] --- protobuf:3.1.0:compile (default) @ acme-nl-decoder ---
+@@advance 0.3
+[INFO] --- protobuf:3.1.0:compile-custom (default) @ acme-nl-decoder ---
+@@advance 0.3
+[INFO] --- compiler:3.1.0:compile (default-compile) @ acme-nl-decoder ---
+[INFO] Compiling 80 source files with javac [debug release 21] to target/classes
+@@advance 1.4
+[INFO] --- resources:3.1.0:testResources (default-testResources) @ acme-nl-decoder ---
+[INFO] --- protobuf:3.1.0:test-compile (default) @ acme-nl-decoder ---
+@@advance 0.2
+[INFO] --- protobuf:3.1.0:test-compile-custom (default) @ acme-nl-decoder ---
+@@advance 0.2
+[INFO] --- compiler:3.1.0:testCompile (default-testCompile) @ acme-nl-decoder ---
+@@advance 0.7
+[INFO] --- surefire:3.1.0:test (default-test) @ acme-nl-decoder ---
+[INFO] No tests to run.
+[INFO] --- jar:3.1.0:jar (default-jar) @ acme-nl-decoder ---
+@@advance 0.3
+[INFO] --- install:3.1.0:install (default-install) @ acme-nl-decoder ---
+@@advance 0.1
+[INFO] --------------------< com.acme:acme-storage >---------------------
+[INFO] Building Acme Storage 2.0.0   [5/14]
+[INFO]   from acme-storage/pom.xml
+[INFO] -------------------------------[ jar ]--------------------------------
+[INFO] 
+[INFO] --- clean:3.1.0:clean (default-clean) @ acme-storage ---
+[INFO] --- resources:3.1.0:resources (default-resources) @ acme-storage ---
+[INFO] Copying 3 resources from src/main/resources to target/classes
+@@advance 0.1
+[INFO] --- compiler:3.1.0:compile (default-compile) @ acme-storage ---
+[INFO] Compiling 120 source files with javac [debug release 21] to target/classes
+@@advance 1.9
+[INFO] --- resources:3.1.0:testResources (default-testResources) @ acme-storage ---
+[INFO] --- compiler:3.1.0:testCompile (default-testCompile) @ acme-storage ---
+@@advance 0.7
+[INFO] --- surefire:3.1.0:test (default-test) @ acme-storage ---
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.acme.acmestorage.Part0Test
+some noise from tests
+[WARNING] Tests run: 15, Failures: 0, Errors: 0, Skipped: 2, Time elapsed: 1.300 s -- in com.acme.acmestorage.Part0Test
+[INFO] Running com.acme.acmestorage.Part1Test
+some noise from tests
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.300 s -- in com.acme.acmestorage.Part1Test
+[INFO] Running com.acme.acmestorage.Part2Test
+some noise from tests
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.300 s -- in com.acme.acmestorage.Part2Test
+[INFO] Running com.acme.acmestorage.Part3Test
+some noise from tests
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.300 s -- in com.acme.acmestorage.Part3Test
+[INFO] 
+[INFO] Results:
+[INFO] 
+[WARNING] Tests run: 60, Failures: 0, Errors: 0, Skipped: 2
+[INFO] 
+@@advance 5.2
+[INFO] --- jar:3.1.0:jar (default-jar) @ acme-storage ---
+@@advance 0.3
+[INFO] --- install:3.1.0:install (default-install) @ acme-storage ---
+@@advance 0.1
+[INFO] ---------------------< com.acme:acme-events >---------------------
+[INFO] Building Acme Events 2.0.0   [6/14]
+[INFO]   from acme-events/pom.xml
+[INFO] -------------------------------[ jar ]--------------------------------
+[INFO] 
+[INFO] --- clean:3.1.0:clean (default-clean) @ acme-events ---
+[INFO] --- resources:3.1.0:resources (default-resources) @ acme-events ---
+[INFO] Copying 3 resources from src/main/resources to target/classes
+@@advance 0.1
+[INFO] --- compiler:3.1.0:compile (default-compile) @ acme-events ---
+[INFO] Compiling 60 source files with javac [debug release 21] to target/classes
+@@advance 1.1
+[INFO] --- resources:3.1.0:testResources (default-testResources) @ acme-events ---
+[INFO] --- compiler:3.1.0:testCompile (default-testCompile) @ acme-events ---
+@@advance 0.7
+[INFO] --- surefire:3.1.0:test (default-test) @ acme-events ---
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.acme.acmeevents.Part0Test
+some noise from tests
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.500 s -- in com.acme.acmeevents.Part0Test
+[INFO] Running com.acme.acmeevents.Part1Test
+some noise from tests
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.500 s -- in com.acme.acmeevents.Part1Test
+[INFO] Running com.acme.acmeevents.Part2Test
+some noise from tests
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.500 s -- in com.acme.acmeevents.Part2Test
+[INFO] Running com.acme.acmeevents.Part3Test
+some noise from tests
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.500 s -- in com.acme.acmeevents.Part3Test
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 31, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+@@advance 2.0
+[INFO] --- jar:3.1.0:jar (default-jar) @ acme-events ---
+@@advance 0.3
+[INFO] --- install:3.1.0:install (default-install) @ acme-events ---
+@@advance 0.1
+[INFO] --------------------< com.acme:acme-workflow >--------------------
+[INFO] Building Acme Workflow Engine 2.0.0   [7/14]
+[INFO]   from acme-workflow/pom.xml
+[INFO] -------------------------------[ jar ]--------------------------------
+[INFO] 
+[INFO] --- clean:3.1.0:clean (default-clean) @ acme-workflow ---
+[INFO] --- resources:3.1.0:resources (default-resources) @ acme-workflow ---
+[INFO] Copying 3 resources from src/main/resources to target/classes
+@@advance 0.1
+[INFO] --- compiler:3.1.0:compile (default-compile) @ acme-workflow ---
+[INFO] Compiling 300 source files with javac [debug release 21] to target/classes
+@@advance 5.2
+[INFO] --- resources:3.1.0:testResources (default-testResources) @ acme-workflow ---
+[INFO] --- compiler:3.1.0:testCompile (default-testCompile) @ acme-workflow ---
+@@advance 0.7
+[INFO] --- surefire:3.1.0:test (default-test) @ acme-workflow ---
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.acme.acmeworkflow.Part0Test
+some noise from tests
+[WARNING] Tests run: 178, Failures: 0, Errors: 0, Skipped: 4, Time elapsed: 7.625 s -- in com.acme.acmeworkflow.Part0Test
+[INFO] Running com.acme.acmeworkflow.Part1Test
+some noise from tests
+[INFO] Tests run: 178, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 7.625 s -- in com.acme.acmeworkflow.Part1Test
+[INFO] Running com.acme.acmeworkflow.Part2Test
+some noise from tests
+[INFO] Tests run: 178, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 7.625 s -- in com.acme.acmeworkflow.Part2Test
+[INFO] Running com.acme.acmeworkflow.Part3Test
+some noise from tests
+[INFO] Tests run: 178, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 7.625 s -- in com.acme.acmeworkflow.Part3Test
+[INFO] 
+[INFO] Results:
+[INFO] 
+[WARNING] Tests run: 712, Failures: 0, Errors: 0, Skipped: 4
+[INFO] 
+@@advance 30.5
+[INFO] --- jar:3.1.0:jar (default-jar) @ acme-workflow ---
+@@advance 0.3
+[INFO] --- install:3.1.0:install (default-install) @ acme-workflow ---
+@@advance 0.1
+[INFO] ----------------------< com.acme:acme-mcp >-----------------------
+[INFO] Building Acme MCP Core 2.0.0   [8/14]
+[INFO]   from acme-mcp/pom.xml
+[INFO] -------------------------------[ jar ]--------------------------------
+[INFO] 
+[INFO] --- clean:3.1.0:clean (default-clean) @ acme-mcp ---
+[INFO] --- resources:3.1.0:resources (default-resources) @ acme-mcp ---
+[INFO] Copying 3 resources from src/main/resources to target/classes
+@@advance 0.1
+[INFO] --- compiler:3.1.0:compile (default-compile) @ acme-mcp ---
+[INFO] Compiling 150 source files with javac [debug release 21] to target/classes
+@@advance 2.2
+[INFO] --- resources:3.1.0:testResources (default-testResources) @ acme-mcp ---
+[INFO] --- compiler:3.1.0:testCompile (default-testCompile) @ acme-mcp ---
+@@advance 0.7
+[INFO] --- surefire:3.1.0:test (default-test) @ acme-mcp ---
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.acme.acmemcp.Part0Test
+some noise from tests
+[WARNING] Tests run: 50, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 2.475 s -- in com.acme.acmemcp.Part0Test
+[INFO] Running com.acme.acmemcp.Part1Test
+some noise from tests
+[INFO] Tests run: 50, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.475 s -- in com.acme.acmemcp.Part1Test
+[INFO] Running com.acme.acmemcp.Part2Test
+some noise from tests
+[INFO] Tests run: 50, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.475 s -- in com.acme.acmemcp.Part2Test
+[INFO] Running com.acme.acmemcp.Part3Test
+some noise from tests
+[INFO] Tests run: 53, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.475 s -- in com.acme.acmemcp.Part3Test
+[INFO] 
+[INFO] Results:
+[INFO] 
+[WARNING] Tests run: 203, Failures: 0, Errors: 0, Skipped: 1
+[INFO] 
+@@advance 9.9
+[INFO] --- jar:3.1.0:jar (default-jar) @ acme-mcp ---
+@@advance 0.3
+[INFO] --- install:3.1.0:install (default-install) @ acme-mcp ---
+@@advance 0.1
+[INFO] -----------------< com.acme:acme-memory-client >------------------
+[INFO] Building Acme Memory Client 2.0.0   [9/14]
+[INFO]   from acme-memory-client/pom.xml
+[INFO] -------------------------------[ jar ]--------------------------------
+[INFO] 
+[INFO] --- clean:3.1.0:clean (default-clean) @ acme-memory-client ---
+[INFO] --- resources:3.1.0:resources (default-resources) @ acme-memory-client ---
+[INFO] Copying 3 resources from src/main/resources to target/classes
+@@advance 0.1
+[INFO] --- compiler:3.1.0:compile (default-compile) @ acme-memory-client ---
+[INFO] Compiling 90 source files with javac [debug release 21] to target/classes
+@@advance 1.6
+[INFO] --- resources:3.1.0:testResources (default-testResources) @ acme-memory-client ---
+[INFO] --- compiler:3.1.0:testCompile (default-testCompile) @ acme-memory-client ---
+@@advance 0.7
+[INFO] --- surefire:3.1.0:test (default-test) @ acme-memory-client ---
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.acme.acmememoryclient.Part0Test
+some noise from tests
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.775 s -- in com.acme.acmememoryclient.Part0Test
+[INFO] Running com.acme.acmememoryclient.Part1Test
+some noise from tests
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.775 s -- in com.acme.acmememoryclient.Part1Test
+[INFO] Running com.acme.acmememoryclient.Part2Test
+some noise from tests
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.775 s -- in com.acme.acmememoryclient.Part2Test
+[INFO] Running com.acme.acmememoryclient.Part3Test
+some noise from tests
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.775 s -- in com.acme.acmememoryclient.Part3Test
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 44, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+@@advance 3.1
+[INFO] --- jar:3.1.0:jar (default-jar) @ acme-memory-client ---
+@@advance 0.3
+[INFO] --- shade:3.1.0:shade (default) @ acme-memory-client ---
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 0 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 1 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 2 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 3 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 4 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 5 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 6 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 7 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 8 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 9 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 10 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 11 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 12 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 13 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 14 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 15 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 16 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 17 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 18 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 19 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 20 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 21 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 22 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 23 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 24 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 25 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 26 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 27 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 28 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 29 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 30 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 31 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 32 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 33 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 34 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 35 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 36 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 37 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 38 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 39 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 40 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 41 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 42 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 43 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 44 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 45 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 46 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 47 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 48 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 49 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 50 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 51 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 52 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 53 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 54 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 55 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 56 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 57 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 58 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 59 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 60 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 61 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 62 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 63 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 64 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 65 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 66 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 67 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 68 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 69 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 70 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 71 overlapping resources: 
+[WARNING] jackson-core-2.17.0.jar, jackson-databind.jar define 72 overlapping resources: 
+@@advance 4.4
+[INFO] --- install:3.1.0:install (default-install) @ acme-memory-client ---
+@@advance 0.1
+[INFO] ---------------------< com.acme:acme-tools >----------------------
+[INFO] Building Acme Tools 2.0.0   [10/14]
+[INFO]   from acme-tools/pom.xml
+[INFO] -------------------------------[ jar ]--------------------------------
+[INFO] 
+[INFO] --- clean:3.1.0:clean (default-clean) @ acme-tools ---
+[INFO] --- resources:3.1.0:resources (default-resources) @ acme-tools ---
+[INFO] Copying 3 resources from src/main/resources to target/classes
+@@advance 0.1
+[INFO] --- compiler:3.1.0:compile (default-compile) @ acme-tools ---
+[INFO] Compiling 70 source files with javac [debug release 21] to target/classes
+@@advance 1.2
+[INFO] --- resources:3.1.0:testResources (default-testResources) @ acme-tools ---
+[INFO] --- compiler:3.1.0:testCompile (default-testCompile) @ acme-tools ---
+@@advance 0.7
+[INFO] --- surefire:3.1.0:test (default-test) @ acme-tools ---
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.acme.acmetools.Part0Test
+some noise from tests
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.000 s -- in com.acme.acmetools.Part0Test
+[INFO] Running com.acme.acmetools.Part1Test
+some noise from tests
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.000 s -- in com.acme.acmetools.Part1Test
+[INFO] Running com.acme.acmetools.Part2Test
+some noise from tests
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.000 s -- in com.acme.acmetools.Part2Test
+[INFO] Running com.acme.acmetools.Part3Test
+some noise from tests
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.000 s -- in com.acme.acmetools.Part3Test
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 52, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+@@advance 4.0
+[INFO] --- jar:3.1.0:jar (default-jar) @ acme-tools ---
+@@advance 0.3
+[INFO] --- install:3.1.0:install (default-install) @ acme-tools ---
+@@advance 0.1
+[INFO] ---------------------< com.acme:acme-agent >----------------------
+[INFO] Building Acme Agent Runtime 2.0.0   [11/14]
+[INFO]   from acme-agent/pom.xml
+[INFO] -------------------------------[ jar ]--------------------------------
+[INFO] 
+[INFO] --- clean:3.1.0:clean (default-clean) @ acme-agent ---
+[INFO] --- resources:3.1.0:resources (default-resources) @ acme-agent ---
+[INFO] Copying 3 resources from src/main/resources to target/classes
+@@advance 0.1
+[INFO] --- compiler:3.1.0:compile (default-compile) @ acme-agent ---
+[INFO] Compiling 210 source files with javac [debug release 21] to target/classes
+@@advance 3.8
+[INFO] --- resources:3.1.0:testResources (default-testResources) @ acme-agent ---
+[INFO] --- compiler:3.1.0:testCompile (default-testCompile) @ acme-agent ---
+@@advance 0.7
+[INFO] --- surefire:3.1.0:test (default-test) @ acme-agent ---
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.acme.acmeagent.Part0Test
+some noise from tests
+[WARNING] Tests run: 307, Failures: 0, Errors: 0, Skipped: 9, Time elapsed: 10.300 s -- in com.acme.acmeagent.Part0Test
+[INFO] Running com.acme.acmeagent.Part1Test
+some noise from tests
+[INFO] Tests run: 307, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 10.300 s -- in com.acme.acmeagent.Part1Test
+[INFO] Running com.acme.acmeagent.Part2Test
+some noise from tests
+[INFO] Tests run: 307, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 10.300 s -- in com.acme.acmeagent.Part2Test
+[INFO] Running com.acme.acmeagent.Part3Test
+some noise from tests
+[INFO] Tests run: 309, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 10.300 s -- in com.acme.acmeagent.Part3Test
+[INFO] 
+[INFO] Results:
+[INFO] 
+[WARNING] Tests run: 1230, Failures: 0, Errors: 0, Skipped: 9
+[INFO] 
+@@advance 41.2
+[INFO] --- jar:3.1.0:jar (default-jar) @ acme-agent ---
+@@advance 0.3
+[INFO] --- install:3.1.0:install (default-install) @ acme-agent ---
+@@advance 0.1
+[INFO] ----------------------< com.acme:acme-core >----------------------
+[INFO] Building Acme Core Engine 2.0.0   [12/14]
+[INFO]   from acme-core/pom.xml
+[INFO] -------------------------------[ jar ]--------------------------------
+[INFO] 
+[INFO] --- clean:3.1.0:clean (default-clean) @ acme-core ---
+[INFO] --- resources:3.1.0:resources (default-resources) @ acme-core ---
+[INFO] Copying 3 resources from src/main/resources to target/classes
+@@advance 0.1
+[INFO] --- compiler:3.1.0:compile (default-compile) @ acme-core ---
+[INFO] Compiling 520 source files with javac [debug release 21] to target/classes
+@@advance 8.4
+[INFO] --- resources:3.1.0:testResources (default-testResources) @ acme-core ---
+[INFO] --- compiler:3.1.0:testCompile (default-testCompile) @ acme-core ---
+@@advance 0.7
+[INFO] --- surefire:3.1.0:test (default-test) @ acme-core ---
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.acme.acmecore.Part0Test
+some noise from tests
+[WARNING] Tests run: 504, Failures: 0, Errors: 0, Skipped: 12, Time elapsed: 15.775 s -- in com.acme.acmecore.Part0Test
+[INFO] Running com.acme.acmecore.Part1Test
+some noise from tests
+[INFO] Tests run: 504, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 15.775 s -- in com.acme.acmecore.Part1Test
+[INFO] Running com.acme.core.orders.OrderFlowTest
+some noise from tests
+[ERROR] Tests run: 504, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 15.775 s <<< FAILURE! -- in com.acme.core.orders.OrderFlowTest
+[ERROR] com.acme.core.orders.OrderFlowTest.slowCallDoesNotBlock -- Time elapsed: 20.1 s <<< FAILURE!
+java.lang.AssertionError: 
+
+
+Expecting actual:
+  Duration.ofMillis(412)
+to be less than:
+  Duration.ofMillis(100)
+
+	at org.assertj.core.api.AssertionsForClassTypes.assertThat(AssertionsForClassTypes.java:1)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:1)
+	at com.acme.core.orders.OrderFlowTest.slowCallDoesNotBlock(OrderFlowTest.java:88)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.assertj.core.api.AssertionsForClassTypes.assertThat(AssertionsForClassTypes.java:1)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:1)
+	at com.acme.core.orders.OrderFlowTest.slowCallDoesNotBlock(OrderFlowTest.java:88)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+[INFO] Running com.acme.acmecore.Part3Test
+some noise from tests
+[INFO] Tests run: 506, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 15.775 s -- in com.acme.acmecore.Part3Test
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   OrderFlowTest.slowCallDoesNotBlock:88 Expecting actual: ...
+[ERROR] Tests run: 2018, Failures: 1, Errors: 0, Skipped: 12
+[INFO] 
+@@advance 63.1
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for Acme Parent 2.0.0:
+[INFO] 
+[INFO] Acme Parent 2.0.0 .................................................. SUCCESS [  0.100 s]
+[INFO] Acme Common Model 2.0.0 ............................................ SUCCESS [ 24.900 s]
+[INFO] Acme Auth, Audit and secure communication 2.0.0 ............ SUCCESS [ 11.700 s]
+[INFO] Acme Natural Language Decoder Module 2.0.0 ..................... SUCCESS [  3.600 s]
+[INFO] Acme Storage 2.0.0 ................................................. SUCCESS [  8.300 s]
+[INFO] Acme Events 2.0.0 .................................................. SUCCESS [  4.300 s]
+[INFO] Acme Workflow Engine 2.0.0 ......................................... SUCCESS [ 36.900 s]
+[INFO] Acme MCP Core 2.0.0 ................................................ SUCCESS [ 13.300 s]
+[INFO] Acme Memory Client 2.0.0 ........................................... SUCCESS [ 10.300 s]
+[INFO] Acme Tools 2.0.0 ................................................... SUCCESS [  6.400 s]
+[INFO] Acme Agent Runtime 2.0.0 ........................................... SUCCESS [ 46.200 s]
+[INFO] Acme Core Engine 2.0.0 ........................................... FAILURE [ 72.300 s]
+[INFO] Acme Web 2.0.0 ..................................................... SKIPPED
+[INFO] Acme Distribution 2.0.0 ............................................ SKIPPED
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  02:46 min
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.5.3:test (default-test) on project acme-core: There are test failures.
+[ERROR] -> [Help 1]
+[ERROR]   mvn <args> -rf :acme-core

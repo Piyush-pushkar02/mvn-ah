@@ -1,0 +1,264 @@
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldBase has been called by com.google.inject.internal.aop.HiddenClassDefiner (file:/opt/homebrew/Cellar/maven/3.9.11/libexec/lib/guice-5.1.0-classes.jar)
+WARNING: Please consider reporting this to the maintainers of class com.google.inject.internal.aop.HiddenClassDefiner
+WARNING: sun.misc.Unsafe::staticFieldBase will be removed in a future release
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] Sample Parent                                                      [pom]
+[INFO] sample-core                                                        [jar]
+[INFO] sample-util                                                        [jar]
+[INFO] sample-app                                                         [jar]
+[INFO] 
+[INFO] ----------------------< com.sample:sample-parent >----------------------
+[INFO] Building Sample Parent 1.0.0                                       [1/4]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ sample-parent ---
+[INFO] 
+[INFO] --- install:3.1.2:install (default-install) @ sample-parent ---
+[INFO] Installing /home/user/sample/pom.xml to /home/user/.m2/repository/com/sample/sample-parent/1.0.0/sample-parent-1.0.0.pom
+[INFO] 
+[INFO] -----------------------< com.sample:sample-core >-----------------------
+[INFO] Building sample-core 1.0.0                                         [2/4]
+[INFO]   from core/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ sample-core ---
+[INFO] Deleting /home/user/sample/core/target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ sample-core ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ sample-core ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 4 source files with javac [debug release 17] to target/classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ sample-core ---
+[INFO] skip non existing resourceDirectory /home/user/sample/core/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ sample-core ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 4 source files with javac [debug release 17] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.5.3:test (default-test) @ sample-core ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.sample.core.Svc2Test
+starting Svc2Test noise on stdout
+some stderr noise from Svc2Test
+adding 1
+adding 2
+adding 3
+adding 4
+adding 5
+adding 6
+adding 7
+adding 8
+names test
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.042 s -- in com.sample.core.Svc2Test
+[INFO] Running com.sample.core.Svc4Test
+starting Svc4Test noise on stdout
+some stderr noise from Svc4Test
+adding 1
+adding 2
+adding 3
+adding 4
+adding 5
+adding 6
+adding 7
+adding 8
+names test
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.sample.core.Svc4Test
+[INFO] Running com.sample.core.Svc3Test
+starting Svc3Test noise on stdout
+some stderr noise from Svc3Test
+adding 1
+adding 2
+adding 3
+adding 4
+adding 5
+adding 6
+adding 7
+adding 8
+names test
+[WARNING] Tests run: 11, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0.010 s -- in com.sample.core.Svc3Test
+[INFO] Running com.sample.core.Svc1Test
+starting Svc1Test noise on stdout
+some stderr noise from Svc1Test
+adding 1
+adding 2
+adding 3
+adding 4
+adding 5
+adding 6
+adding 7
+adding 8
+names test
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.sample.core.Svc1Test
+[INFO] 
+[INFO] Results:
+[INFO] 
+[WARNING] Tests run: 41, Failures: 0, Errors: 0, Skipped: 1
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ sample-core ---
+[INFO] Building jar: /home/user/sample/core/target/sample-core-1.0.0.jar
+[INFO] 
+[INFO] --- install:3.1.2:install (default-install) @ sample-core ---
+[INFO] Installing /home/user/sample/core/pom.xml to /home/user/.m2/repository/com/sample/sample-core/1.0.0/sample-core-1.0.0.pom
+[INFO] Installing /home/user/sample/core/target/sample-core-1.0.0.jar to /home/user/.m2/repository/com/sample/sample-core/1.0.0/sample-core-1.0.0.jar
+[INFO] 
+[INFO] -----------------------< com.sample:sample-util >-----------------------
+[INFO] Building sample-util 1.0.0                                         [3/4]
+[INFO]   from util/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ sample-util ---
+[INFO] Deleting /home/user/sample/util/target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ sample-util ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ sample-util ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 4 source files with javac [debug release 17] to target/classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ sample-util ---
+[INFO] skip non existing resourceDirectory /home/user/sample/util/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ sample-util ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 4 source files with javac [debug release 17] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.5.3:test (default-test) @ sample-util ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.sample.util.Svc2Test
+starting Svc2Test noise on stdout
+some stderr noise from Svc2Test
+adding 1
+adding 2
+adding 3
+adding 4
+adding 5
+adding 6
+adding 7
+adding 8
+names test
+[ERROR] Tests run: 10, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.039 s <<< FAILURE! -- in com.sample.util.Svc2Test
+[ERROR] com.sample.util.Svc2Test.failSwitch -- Time elapsed: 0.003 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected one but was two ==> expected: <1> but was: <2>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+	at com.sample.util.Svc2Test.failSwitch(Svc2Test.java:11)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[INFO] Running com.sample.util.Svc4Test
+starting Svc4Test noise on stdout
+some stderr noise from Svc4Test
+adding 1
+adding 2
+adding 3
+adding 4
+adding 5
+adding 6
+adding 7
+adding 8
+names test
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.sample.util.Svc4Test
+[INFO] Running com.sample.util.Svc3Test
+starting Svc3Test noise on stdout
+some stderr noise from Svc3Test
+adding 1
+adding 2
+adding 3
+adding 4
+adding 5
+adding 6
+adding 7
+adding 8
+names test
+[ERROR] Tests run: 12, Failures: 1, Errors: 0, Skipped: 1, Time elapsed: 0.008 s <<< FAILURE! -- in com.sample.util.Svc3Test
+[ERROR] com.sample.util.Svc3Test.multiline -- Time elapsed: 0.001 s <<< FAILURE!
+java.lang.AssertionError: 
+
+
+Expecting actual:
+  1
+to be equal to:
+  2
+
+	at com.sample.util.Svc3Test.multiline(Svc3Test.java:10)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+[INFO] Running com.sample.util.Svc1Test
+starting Svc1Test noise on stdout
+some stderr noise from Svc1Test
+adding 1
+adding 2
+adding 3
+adding 4
+adding 5
+adding 6
+adding 7
+adding 8
+names test
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.sample.util.Svc1Test
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   Svc2Test.failSwitch:11 expected one but was two ==> expected: <1> but was: <2>
+[ERROR]   Svc3Test.multiline:10 
+
+Expecting actual:
+  1
+to be equal to:
+  2
+
+[INFO] 
+[ERROR] Tests run: 42, Failures: 2, Errors: 0, Skipped: 1
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for Sample Parent 1.0.0:
+[INFO] 
+[INFO] Sample Parent ...................................... SUCCESS [  0.109 s]
+[INFO] sample-core ........................................ SUCCESS [  1.038 s]
+[INFO] sample-util ........................................ FAILURE [  0.443 s]
+[INFO] sample-app ......................................... SKIPPED
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.645 s
+[INFO] Finished at: 2026-11-30T10:01:06+00:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.5.3:test (default-test) on project sample-util: There are test failures.
+[ERROR] 
+[ERROR] See /home/user/sample/util/target/surefire-reports for the individual test results.
+[ERROR] See dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+[ERROR] 
+[ERROR] After correcting the problems, you can resume the build with the command
+[ERROR]   mvn <args> -rf :sample-util

@@ -1,0 +1,16 @@
+[package]
+name = "mvn-ah"
+version = "0.1.0"
+edition = "2021"
+description = "Run Maven with compact, Homebrew-style progress output; the full raw log is always kept on disk"
+license = "MIT"
+
+[dependencies]
+regex = "1"
+terminal_size = "0.4"
+ctrlc = "3"
+
+[profile.release]
+lto = true
+strip = true
+codegen-units = 1

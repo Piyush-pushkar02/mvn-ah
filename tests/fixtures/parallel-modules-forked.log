@@ -1,0 +1,324 @@
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldBase has been called by com.google.inject.internal.aop.HiddenClassDefiner (file:/opt/homebrew/Cellar/maven/3.9.11/libexec/lib/guice-5.1.0-classes.jar)
+WARNING: Please consider reporting this to the maintainers of class com.google.inject.internal.aop.HiddenClassDefiner
+WARNING: sun.misc.Unsafe::staticFieldBase will be removed in a future release
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] Sample Parent                                                      [pom]
+[INFO] sample-core                                                        [jar]
+[INFO] sample-util                                                        [jar]
+[INFO] sample-app                                                         [jar]
+[INFO] 
+[INFO] Using the MultiThreadedBuilder implementation with a thread count of 2
+[INFO] 
+[INFO] ----------------------< com.sample:sample-parent >----------------------
+[INFO] Building Sample Parent 1.0.0                                       [1/4]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ sample-parent ---
+[INFO] 
+[INFO] --- install:3.1.2:install (default-install) @ sample-parent ---
+[INFO] Installing /home/user/sample-par/pom.xml to /home/user/.m2/repository/com/sample/sample-parent/1.0.0/sample-parent-1.0.0.pom
+[INFO] 
+[INFO] -----------------------< com.sample:sample-core >-----------------------
+[INFO] Building sample-core 1.0.0                                         [2/4]
+[INFO]   from core/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ sample-core ---
+[INFO] Deleting /home/user/sample-par/core/target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ sample-core ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ sample-core ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 4 source files with javac [debug release 17] to target/classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ sample-core ---
+[INFO] skip non existing resourceDirectory /home/user/sample-par/core/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ sample-core ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 8 source files with javac [debug release 17] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.5.3:test (default-test) @ sample-core ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.sample.core.Svc2Test
+[INFO] Running com.sample.core.Svc4Test
+starting Svc2Test noise on stdout
+some stderr noise from Svc2Test
+starting Svc4Test noise on stdout
+some stderr noise from Svc4Test
+adding 1
+adding 2
+adding 3
+adding 4
+adding 5
+adding 6
+adding 7
+adding 8
+names test
+adding 1
+adding 2
+adding 3
+adding 4
+adding 5
+adding 6
+adding 7
+adding 8
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.071 s -- in com.sample.core.Svc2Test
+names test
+[INFO] Running com.sample.core.Slow3Test
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.072 s -- in com.sample.core.Svc4Test
+[INFO] Running com.sample.core.Svc3Test
+starting Svc3Test noise on stdout
+some stderr noise from Svc3Test
+adding 1
+adding 2
+adding 3
+adding 4
+adding 5
+adding 6
+adding 7
+adding 8
+names test
+[WARNING] Tests run: 11, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0.017 s -- in com.sample.core.Svc3Test
+[INFO] Running com.sample.core.Slow4Test
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.014 s -- in com.sample.core.Slow3Test
+[INFO] Running com.sample.core.Slow2Test
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.013 s -- in com.sample.core.Slow4Test
+[INFO] Running com.sample.core.Slow1Test
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.015 s -- in com.sample.core.Slow2Test
+[INFO] Running com.sample.core.Svc1Test
+starting Svc1Test noise on stdout
+some stderr noise from Svc1Test
+adding 1
+adding 2
+adding 3
+adding 4
+adding 5
+adding 6
+adding 7
+adding 8
+names test
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.012 s -- in com.sample.core.Slow1Test
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 s -- in com.sample.core.Svc1Test
+[INFO] 
+[INFO] Results:
+[INFO] 
+[WARNING] Tests run: 49, Failures: 0, Errors: 0, Skipped: 1
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ sample-core ---
+[INFO] Building jar: /home/user/sample-par/core/target/sample-core-1.0.0.jar
+[INFO] 
+[INFO] --- install:3.1.2:install (default-install) @ sample-core ---
+[INFO] Installing /home/user/sample-par/core/pom.xml to /home/user/.m2/repository/com/sample/sample-core/1.0.0/sample-core-1.0.0.pom
+[INFO] Installing /home/user/sample-par/core/target/sample-core-1.0.0.jar to /home/user/.m2/repository/com/sample/sample-core/1.0.0/sample-core-1.0.0.jar
+[INFO] 
+[INFO] 
+[INFO] -----------------------< com.sample:sample-app >------------------------
+[INFO] Building sample-app 1.0.0                                          [3/4]
+[INFO] -----------------------< com.sample:sample-util >-----------------------
+[INFO]   from app/pom.xml
+[INFO] Building sample-util 1.0.0                                         [4/4]
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO]   from util/pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ sample-app ---
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ sample-util ---
+[INFO] Deleting /home/user/sample-par/app/target
+[INFO] Deleting /home/user/sample-par/util/target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ sample-app ---
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ sample-util ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ sample-app ---
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ sample-util ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 4 source files with javac [debug release 17] to target/classes
+[INFO] Compiling 4 source files with javac [debug release 17] to target/classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ sample-app ---
+[INFO] skip non existing resourceDirectory /home/user/sample-par/app/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ sample-app ---
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ sample-util ---
+[INFO] skip non existing resourceDirectory /home/user/sample-par/util/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ sample-util ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 4 source files with javac [debug release 17] to target/test-classes
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 4 source files with javac [debug release 17] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.5.3:test (default-test) @ sample-app ---
+[INFO] 
+[INFO] --- surefire:3.5.3:test (default-test) @ sample-util ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.sample.app.Svc2Test
+starting Svc2Test noise on stdout
+some stderr noise from Svc2Test
+adding 1
+[INFO] Running com.sample.app.Svc4Test
+[INFO] Running com.sample.util.Svc2Test
+adding 2
+adding 3
+adding 4
+adding 5
+adding 6
+adding 7
+adding 8
+names test
+starting Svc4Test noise on stdout
+some stderr noise from Svc4Test
+starting Svc2Test noise on stdout
+some stderr noise from Svc2Test
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.288 s -- in com.sample.app.Svc2Test
+[INFO] Running com.sample.app.Svc3Test
+starting Svc3Test noise on stdout
+some stderr noise from Svc3Test
+[INFO] Running com.sample.util.Svc4Test
+adding 1
+adding 2
+adding 3
+adding 4
+adding 5
+adding 6
+adding 7
+adding 8
+names test
+[WARNING] Tests run: 11, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0.065 s -- in com.sample.app.Svc3Test
+[INFO] Running com.sample.app.Svc1Test
+starting Svc1Test noise on stdout
+some stderr noise from Svc1Test
+adding 1
+adding 2
+adding 3
+adding 4
+adding 5
+adding 1
+adding 6
+adding 7
+adding 8
+adding 2
+adding 3
+adding 4
+adding 5
+adding 6
+adding 7
+adding 8
+names test
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.537 s -- in com.sample.util.Svc2Test
+[INFO] Running com.sample.util.Svc3Test
+starting Svc3Test noise on stdout
+some stderr noise from Svc3Test
+adding 1
+names test
+adding 2
+starting Svc4Test noise on stdout
+some stderr noise from Svc4Test
+adding 3
+adding 4
+adding 5
+adding 6
+adding 7
+adding 1
+adding 8
+names test
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.260 s -- in com.sample.app.Svc1Test
+adding 2
+[WARNING] Tests run: 12, Failures: 0, Errors: 0, Skipped: 1, Time elapsed: 0.016 s -- in com.sample.util.Svc3Test
+adding 3
+adding 4
+[INFO] Running com.sample.util.Svc1Test
+adding 5
+adding 6
+starting Svc1Test noise on stdout
+some stderr noise from Svc1Test
+adding 7
+adding 1
+adding 8
+adding 2
+names test
+adding 3
+adding 4
+adding 5
+adding 6
+adding 7
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.610 s -- in com.sample.app.Svc4Test
+[INFO] 
+[INFO] Results:
+[INFO] 
+[WARNING] Tests run: 41, Failures: 0, Errors: 0, Skipped: 1
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ sample-app ---
+adding 1
+[INFO] Building jar: /home/user/sample-par/app/target/sample-app-1.0.0.jar
+[INFO] 
+[INFO] --- install:3.1.2:install (default-install) @ sample-app ---
+[INFO] Installing /home/user/sample-par/app/pom.xml to /home/user/.m2/repository/com/sample/sample-app/1.0.0/sample-app-1.0.0.pom
+[INFO] Installing /home/user/sample-par/app/target/sample-app-1.0.0.jar to /home/user/.m2/repository/com/sample/sample-app/1.0.0/sample-app-1.0.0.jar
+adding 2
+adding 3
+adding 8
+names test
+adding 4
+adding 5
+adding 6
+adding 7
+adding 8
+names test
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.140 s -- in com.sample.util.Svc1Test
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.612 s -- in com.sample.util.Svc4Test
+[INFO] 
+[INFO] Results:
+[INFO] 
+[WARNING] Tests run: 42, Failures: 0, Errors: 0, Skipped: 1
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ sample-util ---
+[INFO] Building jar: /home/user/sample-par/util/target/sample-util-1.0.0.jar
+[INFO] 
+[INFO] --- install:3.1.2:install (default-install) @ sample-util ---
+[INFO] Installing /home/user/sample-par/util/pom.xml to /home/user/.m2/repository/com/sample/sample-util/1.0.0/sample-util-1.0.0.pom
+[INFO] Installing /home/user/sample-par/util/target/sample-util-1.0.0.jar to /home/user/.m2/repository/com/sample/sample-util/1.0.0/sample-util-1.0.0.jar
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for Sample Parent 1.0.0:
+[INFO] 
+[INFO] Sample Parent ...................................... SUCCESS [  0.128 s]
+[INFO] sample-core ........................................ SUCCESS [  5.547 s]
+[INFO] sample-util ........................................ SUCCESS [  2.586 s]
+[INFO] sample-app ......................................... SUCCESS [  2.433 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  8.318 s (Wall Clock)
+[INFO] Finished at: 2026-11-30T10:07:06+00:00
+[INFO] ------------------------------------------------------------------------

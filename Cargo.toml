@@ -3,6 +3,7 @@ name = "mvn-ah"
 version = "0.1.0"
 edition = "2021"
 description = "Run Maven with compact, Homebrew-style progress output; the full raw log is always kept on disk"
+repository = "https://github.com/Piyush-pushkar02/mvn-ah"
 license = "MIT"
 
 [dependencies]
